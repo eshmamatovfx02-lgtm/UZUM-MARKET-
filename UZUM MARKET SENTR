@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uzum Market Sentr — Алоқа ва Манзил</title>
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:linear-gradient(135deg,#f4f7fb,#e8eef7);color:#172033}
+.wrap{max-width:520px;margin:0 auto;padding:28px 18px 40px}
+.card{background:#fff;border-radius:24px;padding:28px 20px;box-shadow:0 12px 35px rgba(25,45,75,.12);text-align:center}
+h1{margin:0 0 8px;font-size:26px;color:#7000ff}
+.sub{color:#657083;margin-bottom:20px;font-size:15px}
+.sec-title{text-align:left;font-size:12px;font-weight:700;color:#9ca3af;margin:18px 0 6px;text-transform:uppercase;letter-spacing:0.5px}
+a{display:block;text-decoration:none;margin:8px 0;padding:15px 18px;border-radius:16px;background:#f4f7fb;color:#172033;font-weight:700;transition:0.2s}
+a:hover{opacity:0.9;transform:translateY(-1px)}
+.tg{background:#e8f5ff;color:#0878c9}
+.phone{background:#eef8f0;color:#21863a}
+.review{background:#fff5df;color:#9a6500}
+.map{background:#f3edf8;color:#7000ff}
+.address-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;padding:14px;margin:8px 0;text-align:left;font-size:14px;line-height:1.5;color:#334155}
+.note{margin-top:22px;font-size:13px;color:#7a8494}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Uzum Market Sentr</h1>
+    <div class="sub">Савол, таклиф ёки мурожаатларингиз бўлса, биз билан боғланинг.</div>
+
+    <div class="sec-title">Телеграм алоқа</div>
+    <a class="tg" href="https://t.me/Uzummarket_2002" target="_blank">📩 @Uzummarket_2002 га ёзиш</a>
+    <a class="review" href="https://t.me/uzum_market_sentr" target="_blank">⭐ Талаб ва таклифлар гуруҳи</a>
+
+    <div class="sec-title">Телефон рақамлар</div>
+    <a class="phone" href="tel:+998998453439">📞 +998 99 845 34 39</a>
+    <a class="phone" href="tel:+998877630072">📞 +998 87 763 00 72</a>
+
+    <div class="sec-title">Бизнинг манзил</div>
+    <div class="address-box">
+      📍 <strong>Манзил:</strong> Этимшак, Амир Темур 1-кўчаси, 9A-уй
+    </div>
+
+    <div class="sec-title">Харита орқали очиш</div>
+    <a class="map" href="https://yandex.com/maps/?text=Этимшак,+1-я+улица+Амир+Темур,+9A" target="_blank">🗺 Yandex Maps орқали очиш</a>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Этимшак,+1-я+улица+Амир+Темур,+9A" target="_blank">📍 Google Maps орқали очиш</a>
+    <a class="map" href="https://2gis.uz/search/Этимшак,+1-я+улица+Амир+Темур,+9A" target="_blank">🧭 2GIS орқали очиш</a>
+
+    <div class="note">Сизга хизмат кўрсатишдан мамнунмиз!</div>
+  </div>
+</div>
+</body>
+</html>
